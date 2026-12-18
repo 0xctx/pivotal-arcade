@@ -1,0 +1,69 @@
+{
+ "jobs": {
+  "gallery": {
+   "every": null,
+   "kind": "script",
+   "last_end": "2026-12-18T21:30:34Z",
+   "last_start": "2026-12-18T21:25:07Z",
+   "last_status": "ok",
+   "next_try": null,
+   "reason": "",
+   "waiting": {}
+  },
+  "game": {
+   "every": null,
+   "kind": null,
+   "last_end": null,
+   "last_start": null,
+   "last_status": null,
+   "next_try": null,
+   "reason": null,
+   "waiting": null
+  },
+  "remix": {
+   "every": null,
+   "kind": null,
+   "last_end": null,
+   "last_start": null,
+   "last_status": null,
+   "next_try": null,
+   "reason": null,
+   "waiting": null
+  },
+  "votes": {
+   "every": null,
+   "kind": null,
+   "last_end": null,
+   "last_start": null,
+   "last_status": null,
+   "next_try": null,
+   "reason": null,
+   "waiting": null
+  }
+ },
+ "runs": [
+  {
+   "emitted": 0,
+   "end": "2026-12-18T21:25:11Z",
+   "gpu": null,
+   "issue": null,
+   "items_failed": 0,
+   "items_ok": 0,
+   "job": "gallery",
+   "leg": "gallery-1",
+   "merged": null,
+   "model": null,
+   "pr": null,
+   "reason": "",
+   "review": null,
+   "rounds": null,
+   "run": "50391522017",
+   "start": "2026-12-18T21:25:07Z",
+   "status": "ok",
+   "verdict": null,
+   "verify": null
+  }
+ ],
+ "schema": 1,
+ "updated": "2026-12-18T21:30:34Z"
+}
