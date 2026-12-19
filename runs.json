@@ -82,5 +82,26 @@
 "gpu": null,
 "items_ok": 0,
 "items_failed": 0
+},
+{
+"leg": "gallery-1",
+"job": "gallery",
+"status": "ok",
+"start": "2026-12-19T01:41:55Z",
+"end": "2026-12-19T01:42:00Z",
+"issue": null,
+"pr": null,
+"merged": null,
+"model": null,
+"review": null,
+"rounds": null,
+"verify": null,
+"verdict": null,
+"emitted": 0,
+"run": "50426879245",
+"reason": "",
+"gpu": null,
+"items_ok": 0,
+"items_failed": 0
 }
 ]
