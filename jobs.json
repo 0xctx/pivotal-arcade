@@ -16,7 +16,9 @@
   "next_try": null,
   "reason": "",
   "run": "50391522017",
-  "waiting": {}
+  "waiting": {
+   "goal": "2026-12-19T01:17:33Z"
+  }
  },
  "game": {
   "missing": [
@@ -24,11 +26,30 @@
   ]
  },
  "remix": {
+  "every": "7d",
+  "kind": "agent",
+  "last_end": "2026-12-19T01:17:33Z",
+  "last_start": "2026-12-19T01:17:19Z",
+  "last_status": "needs-setup",
   "missing": [
    "CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY or GROQ_API_KEY"
-  ]
+  ],
+  "reason": "add the secret CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY or GROQ_API_KEY",
+  "run": "50424123856",
+  "waiting": {}
  },
  "votes": {
-  "missing": []
+  "defer_since": null,
+  "defers": 0,
+  "every": "1d",
+  "kind": "script",
+  "last_end": "2026-12-19T01:17:33Z",
+  "last_start": "2026-12-19T01:17:13Z",
+  "last_status": "ok",
+  "missing": [],
+  "next_try": null,
+  "reason": "",
+  "run": "50424123856",
+  "waiting": {}
  }
 }
