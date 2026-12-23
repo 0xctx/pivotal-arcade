@@ -16,7 +16,9 @@
   "next_try": null,
   "reason": "",
   "run": "51047565811",
-  "waiting": {}
+  "waiting": {
+   "goal": "2026-12-23T14:56:08Z"
+  }
  },
  "game": {
   "missing": [
@@ -41,13 +43,13 @@
   "defers": 0,
   "every": "1d",
   "kind": "script",
-  "last_end": "2026-12-22T11:36:54Z",
-  "last_start": "2026-12-22T11:36:38Z",
+  "last_end": "2026-12-23T14:56:08Z",
+  "last_start": "2026-12-23T14:55:47Z",
   "last_status": "ok",
   "missing": [],
   "next_try": null,
   "reason": "",
-  "run": "51047441070",
+  "run": "51361878290",
   "waiting": {}
  }
 }
