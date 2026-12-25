@@ -3,14 +3,12 @@
   "gallery": {
    "every": null,
    "kind": "script",
-   "last_end": "2026-12-24T16:30:48Z",
-   "last_start": "2026-12-24T16:30:32Z",
+   "last_end": "2026-12-25T17:45:57Z",
+   "last_start": "2026-12-25T17:45:42Z",
    "last_status": "ok",
    "next_try": null,
    "reason": "",
-   "waiting": {
-    "goal": "2026-12-25T17:45:19Z"
-   }
+   "waiting": {}
   },
   "game": {
    "every": null,
@@ -400,8 +398,29 @@
    "status": "ok",
    "verdict": null,
    "verify": null
+  },
+  {
+   "emitted": 0,
+   "end": "2026-12-25T17:45:46Z",
+   "gpu": null,
+   "issue": null,
+   "items_failed": 0,
+   "items_ok": 0,
+   "job": "gallery",
+   "leg": "gallery-1",
+   "merged": null,
+   "model": null,
+   "pr": null,
+   "reason": "",
+   "review": null,
+   "rounds": null,
+   "run": "51824025727",
+   "start": "2026-12-25T17:45:42Z",
+   "status": "ok",
+   "verdict": null,
+   "verify": null
   }
  ],
  "schema": 1,
- "updated": "2026-12-25T17:45:19Z"
+ "updated": "2026-12-25T17:45:57Z"
 }
