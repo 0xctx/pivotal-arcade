@@ -376,5 +376,26 @@
 "gpu": null,
 "items_ok": 0,
 "items_failed": 0
+},
+{
+"leg": "remix-1",
+"job": "remix",
+"status": "needs-setup",
+"start": "2026-12-26T02:59:35Z",
+"end": "2026-12-26T02:59:35Z",
+"issue": null,
+"pr": null,
+"merged": null,
+"model": "artist",
+"review": "checker",
+"rounds": 0,
+"verify": null,
+"verdict": null,
+"emitted": 0,
+"run": "51887303078",
+"reason": "add the secret CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY or GROQ_API_KEY",
+"gpu": null,
+"items_ok": 0,
+"items_failed": 0
 }
 ]
