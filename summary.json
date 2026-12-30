@@ -3,14 +3,12 @@
   "gallery": {
    "every": null,
    "kind": "script",
-   "last_end": "2026-12-30T04:29:54Z",
-   "last_start": "2026-12-30T04:29:37Z",
+   "last_end": "2026-12-30T04:33:38Z",
+   "last_start": "2026-12-30T04:33:24Z",
    "last_status": "ok",
    "next_try": null,
    "reason": "",
-   "waiting": {
-    "goal": "2026-12-30T04:32:53Z"
-   }
+   "waiting": {}
   },
   "game": {
    "every": null,
@@ -23,14 +21,14 @@
    "waiting": null
   },
   "remix": {
-   "every": null,
-   "kind": null,
-   "last_end": null,
-   "last_start": null,
-   "last_status": null,
+   "every": "7d",
+   "kind": "agent",
+   "last_end": "2026-12-30T04:33:38Z",
+   "last_start": "2026-12-30T04:33:19Z",
+   "last_status": "needs-setup",
    "next_try": null,
-   "reason": null,
-   "waiting": null
+   "reason": "add the secret CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY",
+   "waiting": {}
   },
   "votes": {
    "every": "1d",
@@ -85,8 +83,50 @@
    "status": "ok",
    "verdict": null,
    "verify": null
+  },
+  {
+   "emitted": 0,
+   "end": "2026-12-30T04:33:28Z",
+   "gpu": null,
+   "issue": null,
+   "items_failed": 0,
+   "items_ok": 0,
+   "job": "gallery",
+   "leg": "gallery-1",
+   "merged": null,
+   "model": null,
+   "pr": null,
+   "reason": "",
+   "review": null,
+   "rounds": null,
+   "run": "52679761763",
+   "start": "2026-12-30T04:33:24Z",
+   "status": "ok",
+   "verdict": null,
+   "verify": null
+  },
+  {
+   "emitted": 0,
+   "end": "2026-12-30T04:33:19Z",
+   "gpu": null,
+   "issue": null,
+   "items_failed": 0,
+   "items_ok": 0,
+   "job": "remix",
+   "leg": "remix-1",
+   "merged": null,
+   "model": "artist",
+   "pr": null,
+   "reason": "add the secret CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY",
+   "review": "checker",
+   "rounds": 0,
+   "run": "52679761763",
+   "start": "2026-12-30T04:33:19Z",
+   "status": "needs-setup",
+   "verdict": null,
+   "verify": null
   }
  ],
  "schema": 1,
- "updated": "2026-12-30T04:32:53Z"
+ "updated": "2026-12-30T04:33:38Z"
 }
