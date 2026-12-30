@@ -1,0 +1,23 @@
+[
+{
+"leg": "gallery-1",
+"job": "gallery",
+"status": "ok",
+"start": "2026-12-30T04:29:37Z",
+"end": "2026-12-30T04:29:42Z",
+"issue": null,
+"pr": null,
+"merged": null,
+"model": null,
+"review": null,
+"rounds": null,
+"verify": null,
+"verdict": null,
+"emitted": 0,
+"run": "52679268669",
+"reason": "",
+"gpu": null,
+"items_ok": 0,
+"items_failed": 0
+}
+]
