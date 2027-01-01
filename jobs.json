@@ -16,7 +16,9 @@
   "next_try": null,
   "reason": "",
   "run": "52951584181",
-  "waiting": {}
+  "waiting": {
+   "goal": "2027-01-01T23:37:02Z"
+  }
  },
  "game": {
   "missing": [
@@ -40,17 +42,17 @@
   "waiting": {}
  },
  "votes": {
-  "defer_since": "2027-01-01T17:23:45Z",
-  "defers": 1,
+  "defer_since": null,
+  "defers": 0,
   "every": "1d",
   "kind": "script",
-  "last_end": "2027-01-01T17:23:45Z",
-  "last_start": "2027-01-01T17:23:23Z",
-  "last_status": "deferred",
+  "last_end": "2027-01-01T23:37:02Z",
+  "last_start": "2027-01-01T23:36:46Z",
+  "last_status": "ok",
   "missing": [],
-  "next_try": "2027-01-01T17:53:45Z",
-  "reason": "Status: Downloaded newer image for python@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64",
-  "run": "53172665712",
+  "next_try": null,
+  "reason": "",
+  "run": "53217269347",
   "waiting": {}
  }
 }
