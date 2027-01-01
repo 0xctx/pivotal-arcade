@@ -23,8 +23,8 @@
   "remix": {
    "every": "7d",
    "kind": "agent",
-   "last_end": "2026-12-31T10:53:27Z",
-   "last_start": "2026-12-31T10:53:15Z",
+   "last_end": "2027-01-01T17:23:45Z",
+   "last_start": "2027-01-01T17:23:18Z",
    "last_status": "needs-setup",
    "next_try": null,
    "reason": "add the secret CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY",
@@ -33,11 +33,11 @@
   "votes": {
    "every": "1d",
    "kind": "script",
-   "last_end": "2026-12-31T10:53:27Z",
-   "last_start": "2026-12-31T10:53:12Z",
-   "last_status": "ok",
-   "next_try": null,
-   "reason": "",
+   "last_end": "2027-01-01T17:23:45Z",
+   "last_start": "2027-01-01T17:23:23Z",
+   "last_status": "deferred",
+   "next_try": "2027-01-01T17:53:45Z",
+   "reason": "Status: Downloaded newer image for python@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64",
    "waiting": {}
   }
  },
@@ -188,8 +188,50 @@
    "status": "ok",
    "verdict": null,
    "verify": null
+  },
+  {
+   "emitted": 0,
+   "end": "2027-01-01T17:23:28Z",
+   "gpu": null,
+   "issue": null,
+   "items_failed": 0,
+   "items_ok": 0,
+   "job": "votes",
+   "leg": "votes-1",
+   "merged": null,
+   "model": null,
+   "pr": null,
+   "reason": "Status: Downloaded newer image for python@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64",
+   "review": null,
+   "rounds": null,
+   "run": "53172665712",
+   "start": "2027-01-01T17:23:23Z",
+   "status": "deferred",
+   "verdict": null,
+   "verify": null
+  },
+  {
+   "emitted": 0,
+   "end": "2027-01-01T17:23:18Z",
+   "gpu": null,
+   "issue": null,
+   "items_failed": 0,
+   "items_ok": 0,
+   "job": "remix",
+   "leg": "remix-1",
+   "merged": null,
+   "model": "artist",
+   "pr": null,
+   "reason": "add the secret CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY",
+   "review": "checker",
+   "rounds": 0,
+   "run": "53172665712",
+   "start": "2027-01-01T17:23:18Z",
+   "status": "needs-setup",
+   "verdict": null,
+   "verify": null
   }
  ],
  "schema": 1,
- "updated": "2026-12-31T10:54:04Z"
+ "updated": "2027-01-01T17:23:45Z"
 }

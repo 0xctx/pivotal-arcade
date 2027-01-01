@@ -28,29 +28,29 @@
   "defers": 0,
   "every": "7d",
   "kind": "agent",
-  "last_end": "2026-12-31T10:53:27Z",
-  "last_start": "2026-12-31T10:53:15Z",
+  "last_end": "2027-01-01T17:23:45Z",
+  "last_start": "2027-01-01T17:23:18Z",
   "last_status": "needs-setup",
   "missing": [
    "CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY"
   ],
   "next_try": null,
   "reason": "add the secret CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY",
-  "run": "52951502713",
+  "run": "53172665712",
   "waiting": {}
  },
  "votes": {
-  "defer_since": null,
-  "defers": 0,
+  "defer_since": "2027-01-01T17:23:45Z",
+  "defers": 1,
   "every": "1d",
   "kind": "script",
-  "last_end": "2026-12-31T10:53:27Z",
-  "last_start": "2026-12-31T10:53:12Z",
-  "last_status": "ok",
+  "last_end": "2027-01-01T17:23:45Z",
+  "last_start": "2027-01-01T17:23:23Z",
+  "last_status": "deferred",
   "missing": [],
-  "next_try": null,
-  "reason": "",
-  "run": "52951502713",
+  "next_try": "2027-01-01T17:53:45Z",
+  "reason": "Status: Downloaded newer image for python@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64",
+  "run": "53172665712",
   "waiting": {}
  }
 }
